@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_meteo/services/meteo_api.dart';
-import 'package:flutter_meteo/pages/accueil_page.dart';
+import 'package:flutter_meteo/pages/navigation_page.dart';
 
 void main() async {
   final meteo = await recupererMeteo();
@@ -15,7 +15,7 @@ class MeteoApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: AccueilPage(meteo: meteo),
+      home: NavigationPage(meteo: meteo),
     );
   }
 }

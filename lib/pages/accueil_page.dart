@@ -12,6 +12,8 @@ class AccueilPage extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.blue,
       body: Container(
+        width: double.infinity,
+        height: double.infinity,
         decoration: BoxDecoration(
           image: DecorationImage(
             image: AssetImage('assets/images/fond.jpg'),
@@ -396,79 +398,7 @@ class AccueilPage extends StatelessWidget {
                     ),
                   ),
 
-                  SizedBox(height: 20),
-
-                  Container(
-                    padding: const EdgeInsets.all(16),
-                    decoration: BoxDecoration(
-                      boxShadow: [
-                        BoxShadow(
-                          color: Colors.black.withOpacity(0.5),
-                          blurRadius: 10,
-                          offset: Offset(0, 4),
-                        ),
-                      ],
-                      borderRadius: BorderRadius.circular(50),
-                      color: const Color.fromARGB(164, 52, 110, 107),
-                    ),
-
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                      children: [
-                        Column(
-                          children: [
-                            Icon(
-                              Icons.calendar_month_outlined,
-                              size: 30,
-                              color: Colors.white,
-                            ),
-
-                            SizedBox(height: 8),
-
-                            Text(
-                              'Prévisions',
-                              style: TextStyle(
-                                fontSize: 14,
-                                color: Colors.white,
-                              ),
-                            ),
-                          ],
-                        ),
-
-                        Column(
-                          children: [
-                            Icon(Icons.home, size: 30, color: Colors.white),
-
-                            SizedBox(height: 8),
-
-                            Text(
-                              'Accueil',
-                              style: TextStyle(
-                                fontSize: 14,
-                                color: Colors.white,
-                              ),
-                            ),
-                          ],
-                        ),
-
-                        Column(
-                          children: [
-                            Icon(Icons.person, size: 30, color: Colors.white),
-
-                            SizedBox(height: 8),
-
-                            Text(
-                              'Compte',
-                              style: TextStyle(
-                                fontSize: 14,
-                                color: Colors.white,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ],
-                    ),
-                  ),
+                  SizedBox(height: 120),
                 ],
               ),
             ),
